@@ -753,16 +753,18 @@ export const PRODUCTS = [
 ]
 
 export const CLIENTS = [
-  { name: 'Amul',                 logo: null, tagline: 'The Taste of India' },
-  { name: 'Patanjali',            logo: null, tagline: 'Life Enriched' },
-  { name: "Giani's Ice Cream",    logo: null, tagline: 'Since 1956' },
-  { name: "Hong's Kitchen",       logo: null, tagline: '' },
-  { name: 'Jubilant Lifesciences',logo: null, tagline: '' },
-  { name: 'Vadilal',              logo: null, tagline: '' },
-  { name: 'Paras',                logo: null, tagline: '' },
-  { name: 'Nandini',              logo: null, tagline: '' },
-  { name: 'Dawat Soft Drinks',    logo: null, tagline: '' },
-  { name: 'Samvardhana Motherson',logo: null, tagline: '' },
+  { name: 'Amul',                  logo: '/images/clients/amul.png',                  width: 1400, height: 757,  tagline: 'The Taste of India' },
+  { name: 'Patanjali',             logo: '/images/clients/patanjali.png',             width: 1354, height: 653,  tagline: '' },
+  { name: "Giani's Ice Cream",     logo: '/images/clients/gianis-ice-cream.png',      width: 1048, height: 1048, tagline: 'Since 1956' },
+  { name: "Hong's Kitchen",        logo: '/images/clients/hongs-kitchen.png',         width: 1382, height: 753,  tagline: '' },
+  { name: 'Jubilant Lifesciences', logo: '/images/clients/jubilant-lifesciences.png', width: 1209, height: 902,  tagline: '' },
+  { name: 'Vadilal',               logo: '/images/clients/vadilal.png',               width: 1270, height: 818,  tagline: '' },
+  { name: 'Paras',                 logo: '/images/clients/paras.png',                 width: 1202, height: 919,  tagline: 'Life Enriched' },
+  { name: 'Nandini',               logo: '/images/clients/nandini.png',               width: 1279, height: 838,  tagline: '' },
+  { name: 'Samvardhana Motherson', logo: '/images/clients/samvardhana-motherson.png', width: 1522, height: 586,  tagline: '' },
+  { name: 'Davat Soft Drinks',     logo: '/images/clients/davat-soft-drinks.png',     width: 1348, height: 1000, tagline: '' },
+  { name: 'Fresca Juices',         logo: '/images/clients/fresca-juices.png',         width: 1511, height: 857,  tagline: '' },
+  { name: 'Favprito',              logo: '/images/clients/favrito.png',               width: 1295, height: 600,  tagline: '' },
 ]
 
 export const INDUSTRIES = [

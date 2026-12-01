@@ -173,3 +173,112 @@
 .animate-slideUp {
   animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* ── CLIENT LOGO INFINITE MARQUEE ───────────────────────────────────────────── */
+@keyframes clientMarquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.client-marquee-viewport {
+  --marquee-gap: 12px;
+  container-type: inline-size;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .client-marquee-viewport {
+    --marquee-gap: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .client-marquee-viewport {
+    --marquee-gap: 20px;
+  }
+}
+
+.client-marquee-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  animation: clientMarquee 36s linear infinite;
+  will-change: transform;
+}
+
+.client-marquee-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: stretch;
+  gap: var(--marquee-gap);
+  padding: 0 var(--marquee-gap) 0 0;
+  margin: 0;
+  list-style: none;
+}
+
+.client-marquee-item {
+  flex-shrink: 0;
+  width: 150px;
+  width: calc((100cqw - var(--marquee-gap)) / 2);
+}
+
+@media (min-width: 640px) {
+  .client-marquee-item {
+    width: 215px;
+    width: calc((100cqw - (var(--marquee-gap) * 2)) / 3);
+  }
+}
+
+@media (min-width: 1024px) {
+  .client-marquee-item {
+    width: 280px;
+    width: calc((100cqw - (var(--marquee-gap) * 3)) / 4);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .client-marquee-viewport:hover .client-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .client-marquee-track {
+    animation: none;
+    width: 100%;
+    transform: none;
+  }
+
+  .client-marquee-group-clone {
+    display: none;
+  }
+
+  .client-marquee-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .client-marquee-item {
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (min-width: 640px) {
+  .client-marquee-group {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (min-width: 1024px) {
+  .client-marquee-group {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

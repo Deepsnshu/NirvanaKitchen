@@ -2,6 +2,8 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import QuoteForm from '@/components/QuoteForm'
 import FAQAccordion from '@/components/FAQAccordion'
+import ClientLogoMarquee from '@/components/ClientLogoMarquee'
+import { CLIENTS } from '@/data/products'
 import Link from 'next/link'
 import Image from 'next/image'
 import {
@@ -200,19 +202,7 @@ const INDUSTRIES = [
   { icon: ChefHat, label: 'Commercial Kitchens', desc: 'Cloud kitchens, commissary hubs & retail food production setups' },
 ]
 
-// ── CLIENTS ──────────────────────────────────────────────────────────────────
-const CLIENTS = [
-  'Amul',
-  'Patanjali',
-  "Giani's Ice Cream",
-  "Hong's Kitchen",
-  'Jubilant Lifesciences',
-  'Vadilal',
-  'Paras',
-  'Nandini',
-  'Dawat Soft Drinks',
-  'Samvardhana Motherson',
-]
+// ── CLIENTS DATA: Imported from @/data/products ───────────────────────────────
 
 // ── REAL WORKING ENVIRONMENT GALLERY ─────────────────────────────────────────
 const GALLERY_ITEMS = [
@@ -931,17 +921,8 @@ export default function HomePage() {
               </p>
             </div>
 
-            {/* Authentic Client Badges */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5 mb-12">
-              {CLIENTS.map((name) => (
-                <div
-                  key={name}
-                  className="px-4 py-3 rounded-xl border border-brand-border bg-white text-center shadow-sm flex items-center justify-center font-bold text-sm text-brand-dark hover:border-brand-red hover:shadow-card transition-all"
-                >
-                  <span>{name}</span>
-                </div>
-              ))}
-            </div>
+            {/* Client Brand Logo Infinite Marquee */}
+            <ClientLogoMarquee clients={CLIENTS} />
 
             {/* Official ISO 9001:2015 Certification Element */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5 p-6 sm:p-7 rounded-2xl border-l-4 border-brand-red bg-white shadow-card border border-brand-border">
