@@ -10,15 +10,15 @@ const FABRICATION_SOLUTIONS = [
   {
     id: 'worktables',
     num: '01',
-    title: 'Stainless Steel Worktables',
+    title: 'Stainless Steel Work Tables',
     tagline: 'Heavy-Duty Prep & Butchery Surfaces',
-    desc: 'Custom-designed stainless steel worktables for food preparation, ingredient handling, and everyday commercial kitchen operations. Available in configurations suited to your workspace and functional requirements.',
+    desc: 'Custom-designed stainless steel work tables for food preparation, ingredient handling, and everyday commercial kitchen operations. Available in configurations suited to your workspace and functional requirements.',
     image: '/images/fab-ss-worktable.png',
     badge: 'AISI 304 Food-Grade',
     features: [
       'Sound-deadened 16 SWG under-tops with heavy reinforcement channels',
       'Adjustable heavy-duty bullet feet for uneven floor leveling',
-      'Custom splashback height (50mm–150mm) & undershelf configurations',
+      'Optional rear backsplash (50mm–150mm) & customizable undershelf configurations',
       'Available with removable polyethylene butcher cutting blocks',
     ],
     specs: {
@@ -31,9 +31,9 @@ const FABRICATION_SOLUTIONS = [
   {
     id: 'prep-counters',
     num: '02',
-    title: 'Customized Preparation Counters',
+    title: 'Custom SS Preparation Counters & Work Tables',
     tagline: 'Optimized Workflow & Ergonomic Heights',
-    desc: 'Practical preparation counters designed around your kitchen layout, working height, storage needs, and operational workflow to support organized food preparation.',
+    desc: 'Practical preparation counters designed according to your kitchen layout, working height, storage needs, and operational workflow to support organized food preparation.',
     image: '/images/fab-prep-counter.jpg',
     badge: 'Ergonomic Workflow',
     features: [
@@ -54,7 +54,7 @@ const FABRICATION_SOLUTIONS = [
     num: '03',
     title: 'Stainless Steel Sinks & Washing Stations',
     tagline: 'Deep-Drawn Sanitary Pot & Utensil Sinks',
-    desc: 'Customized washing solutions for commercial kitchens, including sink units and washing stations planned according to available space and operational requirements.',
+    desc: 'Customized washing solutions for commercial kitchens, including sink units, pre-rinse units, and mobile sink stations planned according to available space and operational requirements.',
     image: '/images/fab-washing-sink.png',
     badge: 'Sanitary TIG Welded',
     features: [
@@ -86,7 +86,7 @@ const FABRICATION_SOLUTIONS = [
     ],
     specs: {
       gauge: '16 SWG Shelves / 14 SWG Uprights',
-      grade: 'AISI 304 / 202 options',
+      grade: 'SS 202 / 204 / 304 options',
       load: '200 kg per shelf tier',
       adjustability: 'Fixed or 50mm pitch adjustable',
     },
@@ -95,12 +95,12 @@ const FABRICATION_SOLUTIONS = [
     id: 'trolleys',
     num: '05',
     title: 'Stainless Steel Trolleys',
-    tagline: 'Smooth Transportation & Clearing Solutions',
-    desc: 'Functional utility and transportation trolleys designed to support the movement of kitchen supplies, utensils, and materials within commercial facilities.',
+    tagline: 'Mobile Running & Clearing Solutions',
+    desc: 'Functional mobile running and clearing trolleys designed to support the smooth movement of kitchen supplies, utensils, and prepared dishes within commercial facilities.',
     image: '/images/fab-trolleys.jpg',
     badge: 'Heavy-Duty Castors',
     features: [
-      '2-tier & 3-tier deep-lipped utility and clearing trolley models',
+      '2-tier & 3-tier deep-lipped mobile running and clearing trolley models',
       'Four non-marking swivel polyurethane castors (2 equipped with brakes)',
       'Ergonomic tubular push handles welded seamlessly to chassis',
       'Impact corner rubber bumpers to safeguard doors and walls',
@@ -115,11 +115,11 @@ const FABRICATION_SOLUTIONS = [
   {
     id: 'exhaust-hoods',
     num: '06',
-    title: 'Customized Exhaust Hoods & Counters',
+    title: 'Exhaust Hoods With SS Baffle Filters',
     tagline: 'High-Velocity Smoke & Heat Extraction',
-    desc: 'Fabrication options for selected kitchen hoods, counters, and related stainless steel fixtures, based on project specifications and kitchen requirements.',
+    desc: 'Exhaust Hood with SS Baffle Filters fabricated in Stainless Steel 202/204/304/316, customized for island or wall-mounted commercial cooking lines according to project requirements.',
     image: '/images/fab-exhaust-island.png',
-    badge: 'Baffle Filter System',
+    badge: 'SS Baffle Filter System',
     features: [
       'Island canopies, wall-mounted box type & compensator hoods',
       'Removable commercial stainless steel baffle grease filters',
@@ -128,22 +128,22 @@ const FABRICATION_SOLUTIONS = [
     ],
     specs: {
       gauge: '18 / 16 SWG Stainless Steel',
-      grade: 'AISI 304 / AISI 430',
+      grade: 'Stainless Steel 202/204/304/316',
       extraction: 'Calculated CFM sizing per equipment line',
-      filters: 'Flame-retardant SS Baffle Filters',
+      filters: 'Exhaust Hood with SS Baffle Filters',
     },
   },
   {
     id: 'dish-landing',
     num: '07',
-    title: 'Dish Landing Tables & Utility Units',
-    tagline: 'Hygienic Flow for Warewashing Areas',
-    desc: 'Practical stainless steel units designed for dishwashing areas, utensil handling, and organized movement between washing and storage zones.',
-    image: '/images/fab-dish-landing.jpg',
+    title: 'Dish Landing & Ware Washing Units',
+    tagline: 'Hygienic Flow for Ware Washing Areas',
+    desc: 'Practical stainless steel units designed for commercial dishwasher integration, dish landing areas, utensil handling, and organized movement between washing and storage zones.',
+    image: '/images/warewashing-dishwasher-system.jpg',
     badge: 'Hygienic Flow',
     features: [
-      'Direct slide-in rail channels connecting to hood-type dishwashers',
-      'Circular rubber-collared scraping holes for quick organic waste bin drop',
+      'Direct slide-in rail channels connecting to hood-type commercial dishwashers',
+      'Integrated pre-rinse spray stations & scraping inlets for soiled ware',
       'Overhead basket storage racks for clean commercial 500x500mm racks',
       'Sloped drain surfaces preventing water pooling and bacterial buildup',
     ],
@@ -151,7 +151,7 @@ const FABRICATION_SOLUTIONS = [
       gauge: '16 SWG 304 Stainless Steel',
       grade: 'AISI 304 Full Corrosion Resistance',
       design: 'Left-to-Right or Right-to-Left entry',
-      accessories: 'Pre-rinse sink with scraper collar',
+      accessories: 'Dishwasher pass-through & pre-rinse sink',
     },
   },
   {
@@ -180,7 +180,7 @@ const FABRICATION_SOLUTIONS = [
 const WHY_CHOOSE = [
   {
     title: 'Made to Your Specifications',
-    desc: 'Equipment dimensions and configurations can be planned around your available space and project requirements.',
+    desc: 'Equipment dimensions and configurations can be planned according to your available space and project requirements.',
     icon: '📏',
     stat: '100% Custom',
   },
@@ -192,25 +192,25 @@ const WHY_CHOOSE = [
   },
   {
     title: 'Durable Material Options',
-    desc: 'Stainless steel grades, finishes, and construction specifications can be selected according to the intended application and project needs.',
+    desc: 'Stainless Steel 202/204/304/316 grades, Mild Steel (MS), and construction finishes can be selected according to the intended application and project needs.',
     icon: '🛡️',
-    stat: 'SS 304 / 316 Food-Grade',
+    stat: 'SS 202/204/304/316',
   },
   {
     title: 'Hygiene-Conscious Design',
-    desc: 'Smooth, accessible surfaces and practical construction details can support routine cleaning and maintenance.',
+    desc: 'Smooth, accessible surfaces and practical construction details support routine cleaning and maintenance.',
     icon: '✨',
     stat: 'Crevice-Free TIG Joints',
   },
   {
     title: 'Functional & Efficient Layouts',
-    desc: 'Equipment placement and design can help support convenient movement between preparation, cooking, washing, and storage areas.',
+    desc: 'Equipment placement and design help support convenient movement between preparation, cooking, washing, and storage areas.',
     icon: '⚡',
     stat: 'Ergonomic Flow',
   },
   {
     title: 'Solutions for Multiple Industries',
-    desc: 'We support customized equipment requirements for hospitality, food service, healthcare, educational institutions, industrial kitchens, and catering operations.',
+    desc: 'We support customized equipment requirements for hospitality, food service, healthcare, institutional and industrial kitchens & canteens, and catering operations.',
     icon: '🌐',
     stat: 'Cross-Industry',
   },
@@ -235,8 +235,8 @@ const FAB_PROCESS = [
     step: 'Step 3',
     num: '03',
     title: 'Material & Specification Selection',
-    desc: 'We help determine appropriate material grades, finishes, and construction details according to the project.',
-    tag: 'SS 304/316 Specs',
+    desc: 'We help determine appropriate material grades (Stainless Steel 202/204/304/316, Mild Steel (MS), or Aluminium), finishes, and construction details according to the project.',
+    tag: 'SS 202/204/304/316',
   },
   {
     step: 'Step 4',
@@ -265,12 +265,12 @@ const INDUSTRIES = [
   { name: 'Hotels & Resorts', icon: '🏨', desc: 'Heavy-duty buffet, banqueting & prep stations' },
   { name: 'Restaurants & Cafés', icon: '🍽️', desc: 'Compact pass counters & bespoke cook lines' },
   { name: 'Commercial Kitchens', icon: '🍳', desc: 'High-capacity production kitchens' },
-  { name: 'Industrial Canteens', icon: '🏭', desc: 'Mass feeding & high-throughput washing zones' },
+  { name: 'Institutional and Industrial Kitchens & Canteens', icon: '🏭', desc: 'Mass feeding & high-throughput washing zones' },
   { name: 'Hospitals & Healthcare Facilities', icon: '🏥', desc: 'Sanitary AISI 304 sterile kitchen gear' },
   { name: 'Schools, Colleges & Universities', icon: '🎓', desc: 'Durable institutional dining counters' },
   { name: 'Bakeries & Food Production Units', icon: '🥐', desc: 'Flour-proof & humidity-tolerant tables' },
   { name: 'Cloud Kitchens & Catering Businesses', icon: '🚀', desc: 'Modular multi-brand kitchen bays' },
-  { name: 'Food Courts & Institutional Kitchens', icon: '🏢', desc: 'Quick-service pickup & display counters' },
+  { name: 'Food Courts & QSR Hubs', icon: '🏢', desc: 'Quick-service pickup & display counters' },
 ]
 
 export default function CustomFabricationPage() {
@@ -284,7 +284,7 @@ export default function CustomFabricationPage() {
     name: '',
     phone: '',
     email: '',
-    equipmentType: 'Stainless Steel Worktables',
+    equipmentType: 'Stainless Steel Work Tables',
     dimensions: '',
     ssGrade: 'SS 304 (Standard Food Grade)',
     notes: '',
@@ -348,12 +348,12 @@ export default function CustomFabricationPage() {
             <div className="w-16 sm:w-24 h-1 sm:h-1.5 bg-brand-red rounded-full my-4 sm:my-6 shadow-md" />
 
             <p className="text-base sm:text-lg md:text-xl text-white font-semibold max-w-3xl leading-relaxed mb-3 sm:mb-4 drop-shadow-md">
-              Precision-Built. Space-Efficient. Designed Around Your Needs.
+              Precision Engineering. Flawless Finishing and Micron-Level Fabrication Accuracy.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-white/95 max-w-3xl font-light leading-relaxed mb-6 sm:mb-8 drop-shadow-md">
               At Nirvana Niche Products Private Limited, we specialize in customized commercial kitchen fabrication solutions
-              designed to meet the unique requirements of hotels, restaurants, industrial canteens, hospitals, bakeries,
-              cloud kitchens, and institutional kitchens.
+              designed according to the unique requirements of hotels, restaurants, hospitals, bakeries,
+              cloud kitchens, and institutional and industrial kitchens &amp; canteens.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
@@ -370,11 +370,11 @@ export default function CustomFabricationPage() {
                 Request Custom Quote
               </a>
               <a
-                href="tel:+917042933825"
+                href="tel:+917303090998"
                 className="px-4 sm:px-5 py-3 sm:py-3.5 rounded-btn bg-black/60 hover:bg-black/80 backdrop-blur-md text-white font-medium text-xs sm:text-sm border border-white/25 transition-all inline-flex items-center justify-center gap-2 shadow-xl hover:scale-[1.02] min-h-[44px]"
               >
                 <span>📞 Abhay Asthana:</span>
-                <span className="text-red-400 font-bold">+91 7042933825</span>
+                <span className="text-red-400 font-bold">+91 7303090998</span>
               </a>
             </div>
           </div>
@@ -400,7 +400,7 @@ export default function CustomFabricationPage() {
                     We understand that every commercial kitchen has different space constraints, workflow requirements, and operational demands. Our custom fabrication solutions help businesses make the most of their available space with practical designs, durable materials, and functional equipment tailored to their specifications.
                   </p>
                   <p className="text-sm sm:text-base text-brand-charcoal/85">
-                    From stainless steel worktables and preparation counters to washing stations, storage racks, trolleys, and specialized kitchen fixtures, we help transform your kitchen requirements into practical equipment solutions.
+                    From custom SS preparation counters &amp; work tables to washing stations, storage racks, mobile running trolleys, and exhaust hoods with SS baffle filters, we transform your kitchen requirements into reliable equipment built in Stainless Steel 202/204/304/316, Mild Steel (MS), and Aluminium.
                   </p>
                 </div>
 
@@ -408,7 +408,7 @@ export default function CustomFabricationPage() {
                 <div className="mt-8 p-6 rounded-2xl bg-brand-light border-l-4 border-brand-red shadow-sm space-y-2">
                   <h4 className="text-sm font-bold text-brand-dark uppercase tracking-wide flex items-center gap-2">
                     <span className="text-brand-red text-base">●</span>
-                    Need customized kitchen equipment?
+                    Need Customized Dimensions or Kitchen Equipment?
                   </h4>
                   <p className="text-sm text-brand-charcoal leading-relaxed">
                     Contact our team to discuss your project. We review drawings, perform on-site measurements, and deliver precision equipment fabricated at our Sector-6, Noida plant.
@@ -419,8 +419,8 @@ export default function CustomFabricationPage() {
                       <span>→</span>
                     </a>
                     <span className="text-xs text-brand-charcoal/40">|</span>
-                    <a href="tel:+917042933825" className="text-xs font-bold text-brand-dark hover:text-brand-red inline-flex items-center gap-1">
-                      <span>Sales &amp; Marketing: +91 7042933825</span>
+                    <a href="tel:+917303090998" className="text-xs font-bold text-brand-dark hover:text-brand-red inline-flex items-center gap-1">
+                      <span>Sales &amp; Marketing: +91 7303090998</span>
                     </a>
                   </div>
                 </div>
@@ -438,7 +438,7 @@ export default function CustomFabricationPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/30 to-transparent pointer-events-none" />
                   <div className="absolute top-4 left-4 bg-brand-dark/85 backdrop-blur-md border border-white/20 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md">
-                    AISI 304 / 316 Stainless Steel
+                    Stainless Steel 202/204/304/316
                   </div>
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                     <p className="text-xs font-bold text-brand-red uppercase tracking-wider">Sanitary Argon TIG Welding</p>
@@ -492,7 +492,7 @@ export default function CustomFabricationPage() {
                       )}
                     </div>
                     <span className="text-xs font-bold line-clamp-1 block">
-                      {sol.title.replace('Stainless Steel ', '').replace('Customized ', '')}
+                      {sol.id === 'prep-counters' ? 'Preparation Counters' : sol.id === 'exhaust-hoods' ? 'Exhaust Hoods' : sol.id === 'dish-landing' ? 'Dish Landing' : sol.title.replace('Stainless Steel ', '').replace('Customized ', '')}
                     </span>
                   </button>
                 )
@@ -567,10 +567,10 @@ export default function CustomFabricationPage() {
                       Request Quote for {activeSolutionObj.title.split(' ')[0]} →
                     </a>
                     <a
-                      href="tel:+917042933825"
+                      href="tel:+917303090998"
                       className="text-xs font-bold text-brand-charcoal hover:text-brand-red transition-colors inline-flex items-center gap-1.5"
                     >
-                      <span>📞 Direct Call: +91 7042933825</span>
+                      <span>📞 Direct Call: +91 7303090998</span>
                     </a>
                   </div>
                 </div>
@@ -850,10 +850,10 @@ export default function CustomFabricationPage() {
                 Request a Custom Fabrication Enquiry
               </a>
               <a
-                href="tel:+917042933825"
+                href="tel:+917303090998"
                 className="px-5 sm:px-7 py-3 sm:py-3.5 rounded-btn bg-brand-red-deep/50 hover:bg-brand-red-deep border border-white/30 text-white font-semibold text-xs sm:text-base transition-colors text-center inline-flex items-center justify-center min-h-[44px]"
               >
-                Call: +91 7042933825
+                Call: +91 7303090998
               </a>
             </div>
           </div>
@@ -977,6 +977,7 @@ export default function CustomFabricationPage() {
                         >
                           <option value="SS 304 (Standard Food Grade)">AISI 304 (Food-Grade Stainless Steel)</option>
                           <option value="SS 316 (Acid & Chemical Resistant)">AISI 316 (High Acid & Chemical Resistance)</option>
+                          <option value="SS 204 (Commercial Structural)">SS 204 (Commercial Structural Grade)</option>
                           <option value="SS 202 (Economy Commercial)">AISI 202 (Economy Dry Area Commercial)</option>
                           <option value="Need Guidance">Need Engineering Recommendation</option>
                         </select>
@@ -1048,11 +1049,11 @@ export default function CustomFabricationPage() {
                 </div>
                 <div className="pt-4 border-t border-brand-border mt-auto">
                   <a
-                    href="tel:+917042933825"
+                    href="tel:+917303090998"
                     className="inline-flex items-center gap-2 text-sm font-bold text-brand-dark hover:text-brand-red transition-colors"
                   >
                     <span>📞</span>
-                    <span>+91 7042933825</span>
+                    <span>+91 7303090998</span>
                   </a>
                 </div>
               </div>
@@ -1073,11 +1074,11 @@ export default function CustomFabricationPage() {
                 </div>
                 <div className="pt-4 border-t border-brand-border mt-auto">
                   <a
-                    href="tel:+917303090998"
+                    href="tel:+919654981312"
                     className="inline-flex items-center gap-2 text-sm font-bold text-brand-dark hover:text-brand-red transition-colors"
                   >
                     <span>📞</span>
-                    <span>+91 7303090998</span>
+                    <span>+91 9654981312</span>
                   </a>
                 </div>
               </div>

@@ -18,13 +18,13 @@ const PRODUCT_CATEGORIES = [
   { label: 'Tables & Trolleys', id: 'tables-trolleys' },
   { label: 'Washing Equipment', id: 'washing-equipment' },
   { label: 'Display Counters', id: 'display-counters' },
-  { label: 'Customize Equipment', id: 'customize-equipment' },
+  { label: 'Custom Equipment', id: 'customize-equipment' },
 ]
 
-// Contact details — verified from catalogue PDF
+// Contact details — verified team contacts
 const CONTACT = {
   address: 'Plot No. D 59–60, Sector-6, Noida, U.P. 201301',
-  phone1:  '+91 7042933825',
+  phone1:  '+91 9654981312',
   phone2:  '+91 7303090998',
   email:   'Info.nnpplindia@motherson.com',
   website: 'www.nirvanacommercialkitchen.com',
@@ -46,7 +46,7 @@ export default function Footer() {
               <Logo variant="stacked" theme="dark" size="lg" showTagline={false} />
             </div>
             <p className="text-sm text-white/70 leading-relaxed mb-4 max-w-sm">
-              Complete commercial kitchen solutions — Design, Supply, Installation and Support.
+              Complete commercial kitchen solutions — Design, Supply, Installation, and Support.
             </p>
             <div className="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded border border-white/20 text-xs text-white/60">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-red inline-block" />
@@ -98,7 +98,7 @@ export default function Footer() {
                   href="/products"
                   className="text-brand-red hover:underline font-semibold flex items-center gap-1.5"
                 >
-                  <span>View All 18 Categories →</span>
+                  <span>View All Categories →</span>
                 </Link>
               </li>
             </ul>
@@ -159,8 +159,8 @@ export default function Footer() {
           <p className="text-[11px] sm:text-xs text-white/40">
             © {year} Nirvana Niche Products Private Limited. All rights reserved.
           </p>
-          <p className="text-[11px] sm:text-xs text-white/30">
-            Proud to be part of Samvardhana Motherson &nbsp;·&nbsp; ISO 9001:2015
+          <p className="text-[11px] sm:text-xs text-white/60">
+            <span className="text-[#FF4747] font-semibold">Proud to be part of Samvardhana Motherson</span> &nbsp;·&nbsp; ISO 9001:2015
           </p>
         </div>
       </div>

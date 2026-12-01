@@ -107,7 +107,7 @@
 
   .nav-link::after {
     content: '';
-    @apply absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-red
+    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-brand-red
            transition-all duration-200 rounded-full;
   }
 

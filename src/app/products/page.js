@@ -24,7 +24,6 @@ function ProductsContent() {
   const categoryParam = searchParams.get('category') || 'all'
 
   const [selectedCategory, setSelectedCategory] = useState(categoryParam)
-  const [searchQuery, setSearchQuery] = useState('')
 
   const scrollAnchorRef = useRef(null)
   const activePillRef = useRef(null)
@@ -63,7 +62,6 @@ function ProductsContent() {
   // Unified Category Change Handler
   const handleCategorySelect = useCallback((catId) => {
     setSelectedCategory(catId)
-    setSearchQuery('')
 
     // Update URL query parameter shallowly
     const targetUrl = catId === 'all' ? '/products' : `/products?category=${catId}`
@@ -77,7 +75,6 @@ function ProductsContent() {
   useEffect(() => {
     if (categoryParam !== selectedCategory) {
       setSelectedCategory(categoryParam)
-      setSearchQuery('')
       scrollToShowcase(true)
     }
   }, [categoryParam, selectedCategory, scrollToShowcase])
@@ -118,30 +115,17 @@ function ProductsContent() {
     }
   }, [selectedCategory])
 
-  // Filter products based on category and search
+  // Filter products based on selected category
   const filteredProducts = useMemo(() => {
     return PRODUCTS.filter((item) => {
-      // Category match
-      let matchesCategory = true
-      if (selectedCategory !== 'all') {
-        const allowed = CATEGORY_MAP[selectedCategory] || [selectedCategory]
-        matchesCategory = allowed.includes(item.category) ||
-          item.name.toLowerCase().includes(selectedCategory.replace('-', ' '))
-      }
-
-      // Search match
-      let matchesSearch = true
-      if (searchQuery.trim()) {
-        const q = searchQuery.toLowerCase()
-        matchesSearch =
-          item.name.toLowerCase().includes(q) ||
-          (item.catLabel && item.catLabel.toLowerCase().includes(q)) ||
-          (item.enquiryTag && item.enquiryTag.toLowerCase().includes(q))
-      }
-
-      return matchesCategory && matchesSearch
+      if (selectedCategory === 'all') return true
+      const allowed = CATEGORY_MAP[selectedCategory] || [selectedCategory]
+      return (
+        allowed.includes(item.category) ||
+        item.name.toLowerCase().includes(selectedCategory.replace('-', ' '))
+      )
     })
-  }, [selectedCategory, searchQuery])
+  }, [selectedCategory])
 
   const activeCategoryObj = CATEGORIES.find((c) => c.id === selectedCategory) || CATEGORIES[0]
 
@@ -162,7 +146,7 @@ function ProductsContent() {
 
             <div className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] sm:text-xs font-semibold uppercase tracking-wider mb-3 sm:mb-4">
               <span className="w-2 h-2 rounded-full bg-brand-red animate-pulse" />
-              <span>Heavy-Duty Food-Grade SS 304 Equipment</span>
+              <span>Heavy-Duty Stainless Steel (SS 202/204/304/316) Equipment</span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
@@ -176,30 +160,6 @@ function ProductsContent() {
               Explore our comprehensive catalogue of industrial cooking, refrigeration, washing,
               ventilation, and custom stainless steel fabrication machinery engineered for high performance.
             </p>
-
-            {/* Live Search Bar */}
-            <div className="mt-6 sm:mt-8 max-w-xl">
-              <div className="relative">
-                <span className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-white/50 text-base sm:text-lg">
-                  🔍
-                </span>
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search equipment, range, fryer, counter..."
-                  className="w-full pl-11 sm:pl-12 pr-12 py-3 sm:py-3.5 min-h-[44px] rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 text-white placeholder-white/50 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-red focus:bg-white/15 transition-all"
-                />
-                {searchQuery && (
-                  <button
-                    onClick={() => setSearchQuery('')}
-                    className="absolute inset-y-0 right-0 pr-4 flex items-center text-white/60 hover:text-white text-xs font-bold"
-                  >
-                    Clear
-                  </button>
-                )}
-              </div>
-            </div>
           </div>
         </section>
 
@@ -213,7 +173,7 @@ function ProductsContent() {
               <span className="text-xs font-bold text-brand-dark uppercase tracking-wider flex items-center gap-1.5">
                 <span>Select Category</span>
                 <span className="px-2 py-0.5 rounded-full bg-brand-red text-white text-[10px]">
-                  18 Categories
+                  6 Categories
                 </span>
               </span>
               {selectedCategory !== 'all' && (
@@ -342,7 +302,7 @@ function ProductsContent() {
                 <span className="text-3xl sm:text-4xl block mb-3">🔍</span>
                 <h3 className="text-lg sm:text-xl font-bold text-brand-dark mb-2">No Matching Equipment Found</h3>
                 <p className="text-xs sm:text-sm text-brand-charcoal max-w-md mx-auto mb-6 leading-relaxed">
-                  We manufacture custom configurations for this category in SS 304, MS, and Aluminium. Contact our sales engineers for specific dimensions and blueprints.
+                  We manufacture custom configurations for this category in Stainless Steel (SS 202/204/304/316), Mild Steel (MS), and Aluminium. Contact our sales engineers for specific dimensions and blueprints.
                 </p>
                 <button
                   onClick={() => handleCategorySelect('all')}
@@ -362,10 +322,10 @@ function ProductsContent() {
                     Bespoke Commercial Fabrication
                   </span>
                   <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white leading-snug">
-                    Need Custom Dimensions or Specific Blueprint Specs?
+                    Need Customized Dimensions or Specific Blueprint Specs?
                   </h3>
                   <p className="text-xs sm:text-sm text-white/80 mt-2 max-w-2xl font-light leading-relaxed">
-                    Every commercial kitchen is unique. Our in-house engineering and CNC fabrication plant in Sector-6 Noida builds custom cooking ranges, exhaust hoods, Bain Maries, counters, and sink units to your exact CAD blueprint.
+                    Every commercial kitchen is unique. Our in-house engineering and CNC fabrication plant in Sector-6 Noida builds custom cooking ranges, exhaust hoods with SS baffle filters, Bain Maries, counters, and sink units according to your exact CAD blueprint.
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
@@ -373,10 +333,10 @@ function ProductsContent() {
                     Request Custom Fabrication Quote
                   </Link>
                   <a
-                    href="tel:+917042933825"
+                    href="tel:+917303090998"
                     className="px-5 py-2.5 sm:py-3 rounded-btn bg-white/10 hover:bg-white/20 border border-white/30 text-white text-xs sm:text-sm font-semibold transition-colors text-center inline-flex items-center justify-center min-h-[44px]"
                   >
-                    Call: +91 7042933825
+                    Call: +91 7303090998
                   </a>
                 </div>
               </div>

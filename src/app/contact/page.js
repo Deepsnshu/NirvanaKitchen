@@ -26,7 +26,7 @@ export default function ContactPage() {
               </h1>
               <div className="w-16 h-1 bg-brand-red rounded-full my-4 sm:my-5" />
               <p className="text-white/80 text-sm sm:text-base md:text-lg leading-relaxed">
-                Whether you need individual commercial equipment models, custom SS 304 fabrication, or a complete turnkey commercial kitchen setup, our engineering sales team is ready to assist.
+                Whether you need individual commercial equipment models, custom Stainless Steel (SS 202/204/304/316) fabrication, or a complete turnkey commercial kitchen setup, our engineering sales team is ready to assist.
               </p>
             </div>
           </div>
@@ -44,7 +44,7 @@ export default function ContactPage() {
                   <h2 className="text-xl sm:text-2xl font-extrabold text-brand-dark">
                     Nirvana Niche Products Private Limited
                   </h2>
-                  <p className="text-xs sm:text-sm font-semibold text-brand-red mt-0.5">
+                  <p className="text-xs sm:text-sm font-bold text-brand-red mt-0.5">
                     Proud to be part of Samvardhana Motherson
                   </p>
                   <p className="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
@@ -61,11 +61,13 @@ export default function ContactPage() {
                     <div>
                       <span className="text-xs font-semibold text-brand-charcoal/70 block">Direct Telephone</span>
                       <div className="flex flex-col gap-1 mt-1">
-                        <a href="tel:+917042933825" className="text-sm font-bold text-brand-dark hover:text-brand-red transition-colors py-0.5 min-h-[36px] inline-flex items-center">
-                          +91 7042933825
+                        <a href="tel:+919654981312" className="text-sm font-bold text-brand-dark hover:text-brand-red transition-colors py-0.5 min-h-[36px] inline-flex flex-wrap items-center gap-x-2">
+                          <span>+91 9654981312</span>
+                          <span className="text-xs font-medium text-brand-charcoal/70">(Ajay Kumar Abbi)</span>
                         </a>
-                        <a href="tel:+917303090998" className="text-sm font-bold text-brand-dark hover:text-brand-red transition-colors py-0.5 min-h-[36px] inline-flex items-center">
-                          +91 7303090998
+                        <a href="tel:+917303090998" className="text-sm font-bold text-brand-dark hover:text-brand-red transition-colors py-0.5 min-h-[36px] inline-flex flex-wrap items-center gap-x-2">
+                          <span>+91 7303090998</span>
+                          <span className="text-xs font-medium text-brand-charcoal/70">(Abhay Asthana)</span>
                         </a>
                       </div>
                     </div>

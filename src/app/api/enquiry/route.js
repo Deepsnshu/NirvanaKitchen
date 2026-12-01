@@ -54,7 +54,7 @@ export async function POST(request) {
   } catch (error) {
     console.error('[ENQUIRY API ERROR]', error)
     return NextResponse.json(
-      { error: 'Failed to process enquiry. Please call us directly at +91 7042933825.' },
+      { error: 'Failed to process enquiry. Please call us directly at +91 7303090998.' },
       { status: 500 }
     )
   }

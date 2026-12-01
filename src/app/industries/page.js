@@ -19,7 +19,7 @@ import {
 export const metadata = {
   title: 'Industries We Serve | Nirvana Niche Products Private Limited',
   description:
-    'Commercial kitchen equipment solutions for hotels, hospitals, restaurants, corporate canteens, industrial facilities, and cloud kitchens across India.',
+    'Serving businesses across India — commercial kitchen equipment solutions for hotels, hospitals, restaurants, institutional and industrial kitchens & canteens, and cloud kitchens.',
 }
 
 const INDUSTRIES = [
@@ -32,7 +32,7 @@ const INDUSTRIES = [
   {
     icon: Stethoscope,
     title: 'Hospital & Dietary Kitchens',
-    desc: 'Sanitary food preparation and distribution infrastructure complying with clinical hygiene norms. Complete stainless steel SS 304 surfaces and sealed joins.',
+    desc: 'Sanitary food preparation and distribution infrastructure complying with clinical hygiene norms. Complete stainless steel (SS 304 / 316) surfaces and sealed joints.',
     requirements: ['Strict hygiene zoning', 'Insulated meal distribution trolleys', 'Stainless steel preparation tables'],
   },
   {
@@ -51,12 +51,12 @@ const INDUSTRIES = [
     icon: Factory,
     title: 'Industrial Manufacturing Plants',
     desc: 'Mass-cooking equipment and heavy-gauge industrial dining systems built to prepare and serve thousands of meals daily with robust reliability.',
-    requirements: ['Bulk cooking boiling kettles', 'Automatic chapati making machines', 'Heavy-gauge SS canteen tables'],
+    requirements: ['Bulk boiling kettles / boilers', 'Automatic chapati making machines', 'Heavy-gauge SS canteen tables'],
   },
   {
     icon: Building2,
     title: 'Corporate Canteens & IT Parks',
-    desc: 'Self-service buffet counters, heated bain maries, cold salad bars, and heavy-duty institutional dining setups for tech parks and corporate headquarters.',
+    desc: 'Self-service buffet counters, heated Bain Maries, cold salad bars, and heavy-duty institutional dining setups for tech parks and corporate headquarters.',
     requirements: ['Heated & refrigerated buffet counters', 'Tray slide & cutlery stations', 'Fixed-seat dining tables'],
   },
   {
@@ -67,8 +67,8 @@ const INDUSTRIES = [
   },
   {
     icon: GraduationCap,
-    title: 'Institutional Kitchens & Defense Messes',
-    desc: 'High-durability commercial equipment engineered to withstand heavy continuous duty in universities, military messes, and public institutions.',
+    title: 'Institutional and Industrial Kitchens & Canteens',
+    desc: 'High-durability commercial equipment engineered for heavy continuous duty across universities, industrial canteens, defense messes, and public institutions.',
     requirements: ['Large-scale cooking vessels', 'Heavy SS pot wash sinks', 'Modular storage shelving racks'],
   },
   {
@@ -96,7 +96,7 @@ export default function IndustriesPage() {
               </h1>
               <div className="w-16 h-1 bg-brand-red rounded-full my-4 sm:my-5" />
               <p className="text-white/80 text-sm sm:text-base md:text-lg leading-relaxed">
-                From luxury 5-star hotel banquets and clinical hospital dietary kitchens to massive corporate canteens and central base kitchens across India.
+                From luxury 5-star hotel banquets and clinical hospital dietary kitchens to institutional and industrial kitchens &amp; canteens — serving businesses across India.
               </p>
             </div>
           </div>

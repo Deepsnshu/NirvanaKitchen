@@ -44,7 +44,7 @@ const PRODUCT_CATEGORIES = [
     id: 'cooking-equipment',
     icon: Flame,
     label: 'Cooking Equipment',
-    desc: 'Heavy-duty burner ranges, stock pots, Indian & Chinese ranges, tandoors, griddles & boiling pans.',
+    desc: 'Heavy-duty burner ranges, stock pots, boilers / bratt pans / boiling pans, Indian & Chinese ranges, tandoors & griddles.',
     tag: 'Heavy-Duty',
   },
   {
@@ -58,28 +58,28 @@ const PRODUCT_CATEGORIES = [
     id: 'tables-trolleys',
     icon: Layers,
     label: 'Tables & Trolleys',
-    desc: 'Heavy-gauge SS 304 work tables, preparation tables with splashbacks, service & clearing trolleys.',
-    tag: 'SS 304 Certified',
+    desc: 'Heavy-gauge Stainless Steel (SS 202/204/304/316) work tables, preparation counters, and mobile running & clearing trolleys.',
+    tag: 'SS 202/204/304/316',
   },
   {
     id: 'washing-equipment',
     icon: Waves,
     label: 'Washing Equipment',
-    desc: 'Single, double & triple bowl commercial sink units, pot wash sinks, pre-rinse sprays & mop sinks.',
+    desc: 'Commercial dishwashers, pre-rinse units, single, double & triple bowl sink units, pot wash sinks & mobile sink units.',
     tag: 'Sanitary Grade',
   },
   {
     id: 'display-counters',
     icon: Store,
     label: 'Display Counters',
-    desc: 'Curved & flat glass heated display counters, refrigerated sweet display counters, and pickup counters.',
+    desc: 'Air-cooled, direct-cool, curved glass, flat glass, and heated glass display counters for bakeries, cafés, and catering.',
     tag: 'Front of House',
   },
   {
     id: 'customize-equipment',
     icon: Settings,
-    label: 'Customize Equipment',
-    desc: 'Bespoke live food counters, chaat & fruit stations, barbecue units, plate warmers & customized catering equipment.',
+    label: 'Custom Equipment',
+    desc: 'Bespoke live food counters, chaat & fruit stations, BBQ units, plate warmers & customized catering equipment.',
     tag: 'Custom Built',
   },
 ]
@@ -96,7 +96,7 @@ const TURNKEY_STAGES = [
     step: '02',
     icon: Factory,
     title: 'In-House Precision Supply',
-    desc: 'Direct manufacturing and procurement of industrial cooking lines, refrigeration, custom SS prep counters, and bakery equipment from our plant.',
+    desc: 'Direct manufacturing and procurement of industrial cooking lines, refrigeration, custom SS preparation counters & work tables, and bakery equipment from our plant.',
   },
   {
     step: '03',
@@ -107,8 +107,8 @@ const TURNKEY_STAGES = [
   {
     step: '04',
     icon: Headphones,
-    title: 'Pan-India Service & Support',
-    desc: 'Preventive maintenance contracts (AMC), rapid genuine spare parts deployment, and nationwide support backed by our ISO 9001:2015 system.',
+    title: 'Nationwide Service & Support',
+    desc: 'Preventive maintenance contracts (AMC), rapid genuine spare parts deployment, and nationwide support by our experts.',
   },
 ]
 
@@ -117,7 +117,7 @@ const MANUFACTURING_CAPABILITIES = [
   {
     image: '/images/fab-cnc-laser.jpg',
     title: 'CNC Laser Cutting & Bending',
-    desc: 'High-precision computer-controlled cutting and sheet metal bending for flawless seams, accurate miters, and micron-level fabrication tolerances.',
+    desc: 'Precision Engineering. Flawless Finishing and Micron-Level Fabrication Accuracy — achieved through computer-controlled cutting and sheet metal bending.',
     tag: 'Precision Engineering',
   },
   {
@@ -128,14 +128,14 @@ const MANUFACTURING_CAPABILITIES = [
   },
   {
     image: '/images/fab-prep-counter.jpg',
-    title: 'Custom SS Preparation Counters',
+    title: 'Custom SS Preparation Counters & Work Tables',
     desc: 'Heavy-gauge SS 304 workstations with sound-deadening underlay, integrated sink bowls, marine anti-drip edges, and customized under-counter storage.',
     tag: 'SS 304 Fabrication',
   },
   {
     image: '/images/fab-exhaust-island.png',
     title: 'Commercial Ventilation & Exhaust',
-    desc: 'Engineered island and wall-mounted commercial exhaust hoods featuring SS baffle grease filters, fire-rated construction, and optimal static-pressure CFM.',
+    desc: 'Engineered island and wall-mounted exhaust hoods with SS baffle filters, fire-rated construction, and optimal static-pressure airflow.',
     tag: 'Airflow & Safety',
   },
 ]
@@ -150,9 +150,9 @@ const WHY_CHOOSE = [
   },
   {
     icon: Truck,
-    title: 'Pan-India Service Network',
-    subtitle: 'Prompt Nationwide Response',
-    desc: 'Strategically coordinated engineering network providing swift on-site installation, technical commissioning, and preventive maintenance across India.',
+    title: 'Nationwide Service & Support',
+    subtitle: 'Backed by Our Experts',
+    desc: 'Serving businesses across India with swift on-site installation, technical commissioning, and dedicated preventive maintenance.',
   },
   {
     icon: Building2,
@@ -171,9 +171,9 @@ const WHY_CHOOSE = [
 // ── CUSTOM FABRICATION MATERIALS ─────────────────────────────────────────────
 const FABRICATION_MATERIALS = [
   {
-    grade: 'Stainless Steel (SS 304 / 316)',
-    desc: 'Certified food-grade stainless steel fabrication. Highly resistant to heat, food acids, and corrosion. Satin hairline finish for superior sanitation in commercial prep areas.',
-    features: ['SS 304 food-contact surfaces', 'SS 316 for high-corrosion zones', 'Argon-shielded sanitary welds'],
+    grade: 'Stainless Steel (SS 202/204/304/316)',
+    desc: 'Certified stainless steel fabrication across multiple industrial and food-grade alloys. Resistant to heat, food acids, and corrosion, with satin hairline finishes for commercial kitchens.',
+    features: ['SS 304 & 316 food-grade & high-corrosion options', 'SS 202 & 204 structural grades', 'Argon-shielded sanitary welds'],
   },
   {
     grade: 'Mild Steel (MS)',
@@ -194,9 +194,9 @@ const INDUSTRIES = [
   { icon: UtensilsCrossed, label: 'Restaurant Kitchens', desc: 'High-speed cooking ranges, tandoors & chef plating stations' },
   { icon: Coffee, label: 'Café Kitchens', desc: 'Compact prep counters, undercounter chillers & beverage stations' },
   { icon: Factory, label: 'Industrial Kitchens', desc: 'Heavy-capacity bulk cooking lines for manufacturing facilities' },
-  { icon: Building2, label: 'Corporate Canteens', desc: 'Fast-flow automated service lines, bain maries & SS dining tables' },
+  { icon: Building2, label: 'Corporate Canteens', desc: 'Fast-flow automated service lines, Bain Maries & SS dining tables' },
   { icon: Flame, label: 'Bulk Cooking Kitchens', desc: 'High-volume central kitchens, catering units & steam jacketed pans' },
-  { icon: GraduationCap, label: 'Institutional Kitchens', desc: 'Universities, defense messes, residential schools & public canteens' },
+  { icon: GraduationCap, label: 'Institutional & Industrial Kitchens', desc: 'Schools, universities, defense messes & industrial canteens' },
   { icon: ChefHat, label: 'Commercial Kitchens', desc: 'Cloud kitchens, commissary hubs & retail food production setups' },
 ]
 
@@ -229,14 +229,14 @@ const GALLERY_ITEMS = [
     desc: 'Heavy-gauge commercial cooking range paired with custom stainless steel exhaust hood and pickup counters.',
   },
   {
-    image: '/images/fab-dish-landing.jpg',
-    title: 'Heavy-Duty Warewashing & Dish Landing System',
-    category: 'Sanitary Warewashing',
-    desc: 'Custom-fabricated sorting tables, pre-rinse sinks, and dishwasher entry/exit roller integration in SS 304.',
+    image: '/images/warewashing-dishwasher-system.jpg',
+    title: 'Heavy-Duty Ware Washing & Dish Landing System',
+    category: 'Sanitary Ware Washing',
+    desc: 'Commercial stainless steel industrial dishwasher integrated with custom sorting tables, pre-rinse units, and roller dish landing lines.',
   },
   {
     image: '/images/fab-trolleys.jpg',
-    title: 'SS 304 Food Transport & Mobile Clearing Trolleys',
+    title: 'SS 304 Food Transport & Mobile Running Trolleys',
     category: 'Custom Fabrication',
     desc: 'Ergonomic mobile equipment with heavy-duty swivel casters engineered for high-turnover banquet and canteen transit.',
   },
@@ -274,7 +274,7 @@ export default function HomePage() {
               {/* Eyebrow Label */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[11px] sm:text-xs font-semibold uppercase tracking-wider mb-3 sm:mb-4 shadow-xl">
                 <span className="w-2 h-2 rounded-full bg-brand-red animate-pulse" />
-                <span>Proud to be part of Samvardhana Motherson</span>
+                <span className="text-[#FF4747] font-bold">Proud to be part of Samvardhana Motherson</span>
                 <span className="text-white/40 hidden sm:inline">|</span>
                 <span className="text-white/80 hidden sm:inline text-[11px] font-normal normal-case">
                   Industrial Engineering Rigor
@@ -295,7 +295,7 @@ export default function HomePage() {
 
               {/* Subheading / Description */}
               <p className="text-xs sm:text-sm lg:text-[15px] text-white/90 max-w-2xl font-normal leading-relaxed mb-5 sm:mb-6">
-                In-house precision stainless steel (SS 204/304/316) fabrication and heavy-duty commercial cooking, refrigeration, bakery, and institutional kitchen equipment. Serving hotels, restaurants, industrial canteens, and cloud kitchens across India.
+                In-house precision stainless steel (SS 202/204/304/316) fabrication and heavy-duty commercial cooking, refrigeration, bakery, and institutional kitchen equipment. Serving hotels, restaurants, industrial canteens, and cloud kitchens across India.
               </p>
 
               {/* CTA Action Buttons */}
@@ -338,8 +338,8 @@ export default function HomePage() {
                     <ShieldCheck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-brand-red" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-[11px] sm:text-xs font-bold text-white block truncate">SS 304/316 Fabrication</span>
-                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">Certified Food-Grade</span>
+                    <span className="text-[11px] sm:text-xs font-bold text-white block truncate">SS 202/204/304/316</span>
+                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">Certified Fabrication</span>
                   </div>
                 </div>
 
@@ -349,7 +349,7 @@ export default function HomePage() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <span className="text-[11px] sm:text-xs font-bold text-white block truncate">Complete Equipment</span>
-                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">18 Specialized Ranges</span>
+                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">Full Commercial Line</span>
                   </div>
                 </div>
 
@@ -358,8 +358,8 @@ export default function HomePage() {
                     <Truck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-brand-red" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-[11px] sm:text-xs font-bold text-white block truncate">Pan-India Support</span>
-                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">Installation & Service</span>
+                    <span className="text-[11px] sm:text-xs font-bold text-white block truncate">Nationwide Support</span>
+                    <span className="text-[9px] sm:text-[10px] text-white/70 block truncate">Backed by Our Experts</span>
                   </div>
                 </div>
               </div>
@@ -380,7 +380,7 @@ export default function HomePage() {
 
                 <div className="flex items-center gap-1.5">
                   <Building2 className="w-3.5 h-3.5 text-brand-red flex-shrink-0" />
-                  <span>Proud to be part of Samvardhana Motherson</span>
+                  <span className="text-[#FF4747] font-semibold">Proud to be part of Samvardhana Motherson</span>
                 </div>
                 <span className="text-white/30">|</span>
 
@@ -392,7 +392,7 @@ export default function HomePage() {
 
                 <div className="flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-brand-red flex-shrink-0" />
-                  <span>SS 304/316 Food-Grade Fabrication</span>
+                  <span>SS 202/204/304/316 Fabrication</span>
                 </div>
                 <span className="text-white/30">|</span>
 
@@ -404,7 +404,7 @@ export default function HomePage() {
 
                 <div className="flex items-center gap-1.5">
                   <Truck className="w-3.5 h-3.5 text-brand-red flex-shrink-0" />
-                  <span>Pan-India Installation & Service</span>
+                  <span>Nationwide Service & Support</span>
                 </div>
 
               </div>
@@ -430,7 +430,7 @@ export default function HomePage() {
                 <span className="red-bar" />
                 
                 <p className="text-brand-charcoal text-base sm:text-lg leading-relaxed mb-4">
-                  Welcome to <strong>Nirvana Niche Products Private Limited</strong>, an enterprise commercial kitchen equipment manufacturer and turnkey solutions provider, proudly associated with <strong>Samvardhana Motherson</strong>.
+                  Welcome to <strong>Nirvana Niche Products Private Limited</strong>, an enterprise commercial kitchen equipment manufacturer and turnkey solutions provider — <span className="font-bold text-brand-red">Proud to be part of Samvardhana Motherson</span>.
                 </p>
                 <p className="text-brand-charcoal/80 text-sm sm:text-base leading-relaxed mb-8">
                   From architectural requirement analysis and 3D CAD kitchen layouts to precision stainless steel fabrication, heavy-duty commercial cooking lines, cold chain integration, on-site commissioning, and lifecycle service — we build reliable, hygienic, and high-performance kitchen infrastructure tailored to high-volume commercial demands.
@@ -541,7 +541,7 @@ export default function HomePage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                Integrated commercial kitchen solutions designed around your space, workflow, equipment requirements, and operational needs.
+                Integrated commercial kitchen solutions designed according to your space, workflow, equipment requirements, and operational needs.
               </p>
             </div>
 
@@ -598,7 +598,7 @@ export default function HomePage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                Nirvana manufactures and supplies comprehensive commercial kitchen equipment — built with heavy-gauge SS 304, industrial heating elements, and energy-efficient compressors.
+                Nirvana manufactures and supplies comprehensive commercial kitchen equipment — built with heavy-gauge Stainless Steel (SS 202/204/304/316), industrial heating elements, and energy-efficient compressors.
               </p>
             </div>
 
@@ -648,10 +648,10 @@ export default function HomePage() {
                     Custom Manufacturing
                   </span>
                   <h3 className="font-bold text-white text-base mb-2">
-                    Need Custom Dimensions?
+                    Need Customized Dimensions?
                   </h3>
                   <p className="text-xs text-white/80 leading-relaxed">
-                    We fabricate custom-dimensioned stainless steel preparation tables, sinks, dish landings & exhaust canopies in SS 304, MS & Aluminium.
+                    We fabricate custom SS preparation counters &amp; work tables, sink units, dish landings, and exhaust hoods with SS baffle filters in Stainless Steel 202/204/304/316, Mild Steel (MS), and Aluminium.
                   </p>
                 </div>
                 
@@ -682,7 +682,7 @@ export default function HomePage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                Inside our specialized Noida fabrication plant where high-precision machinery, certified SS 304 raw materials, and experienced craftsmen converge to build industrial-grade commercial kitchen equipment.
+                <strong>Precision Engineering. Flawless Finishing and Micron-Level Fabrication Accuracy.</strong> Inside our specialized Noida fabrication plant where high-precision machinery, certified Stainless Steel (SS 202/204/304/316) raw materials, and experienced craftsmen build industrial-grade commercial kitchen equipment.
               </p>
             </div>
 
@@ -742,7 +742,7 @@ export default function HomePage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                Engineering excellence backed by Samvardhana Motherson standards, verified ISO 9001:2015 certifications, and nationwide lifecycle support.
+                Engineering excellence backed by Samvardhana Motherson standards, verified ISO 9001:2015 certifications, and nationwide service and support by our experts.
               </p>
             </div>
 
@@ -787,11 +787,11 @@ export default function HomePage() {
                 <span className="section-label">Custom Manufacturing</span>
                 <h2 className="section-title">
                   Custom Fabrication in{' '}
-                  <em>SS, MS & Aluminium</em>
+                  <em>Mild Steel (MS), Stainless Steel (SS) &amp; Aluminium</em>
                 </h2>
                 <span className="red-bar" />
                 <p className="section-desc">
-                  Purpose-built kitchen equipment and fabrication solutions developed around your dimensions, specifications, and site requirements. Every piece is fabricated in our Noida plant with industrial precision.
+                  Purpose-built kitchen equipment and fabrication solutions developed according to your dimensions, specifications, and site requirements. Every piece is fabricated in our Noida plant with industrial precision.
                 </p>
 
                 {/* 3 Material Highlights */}
@@ -849,7 +849,7 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/30 to-transparent pointer-events-none" />
                   
                   <div className="absolute top-4 right-4 bg-brand-dark/85 backdrop-blur-md text-white text-xs font-semibold px-3.5 py-1.5 rounded-full border border-white/20 shadow-md">
-                    SS 304 / MS / Aluminium
+                    SS 202/204/304/316 · MS · Aluminium
                   </div>
 
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
@@ -860,7 +860,7 @@ export default function HomePage() {
                       Engineered to Architectural Drawings
                     </h4>
                     <p className="text-xs sm:text-sm font-normal text-white/90 leading-relaxed">
-                      Custom SS 304 counters, heavy-duty cooking ranges, dishlanding sink units, and exhaust canopies built to exact kitchen floor plans.
+                      Custom SS preparation counters &amp; work tables, heavy-duty cooking ranges, dish landing sink units, and exhaust hoods with SS baffle filters built according to exact kitchen floor plans.
                     </p>
                   </div>
                 </div>
@@ -923,7 +923,7 @@ export default function HomePage() {
             <div className="max-w-2xl mb-10">
               <span className="section-label">Enterprise Credentials</span>
               <h2 className="section-title">
-                Trusted by <em>1,000+ Clients</em> Across India
+                <em>Serving Businesses Across India</em> — Trusted by 1,000+ Clients
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
@@ -1039,7 +1039,7 @@ export default function HomePage() {
               </h2>
               <span className="red-bar mx-auto" />
               <p className="section-desc mx-auto">
-                Verified answers covering commercial kitchen equipment selection, custom stainless steel fabrication, materials, planning, and pan-India support.
+                Verified answers covering commercial kitchen equipment selection, custom stainless steel fabrication, materials, planning, and nationwide service and support, backed by our experts.
               </p>
             </div>
 
@@ -1084,8 +1084,8 @@ export default function HomePage() {
                     <div>
                       <span className="text-xs text-white/60 block">Direct Sales & Project Inquiries</span>
                       <div className="flex flex-wrap gap-x-3 gap-y-1 mt-0.5">
-                        <a href="tel:+917042933825" className="text-sm font-bold text-white hover:text-brand-red transition-colors">
-                          +91 7042933825
+                        <a href="tel:+919654981312" className="text-sm font-bold text-white hover:text-brand-red transition-colors">
+                          +91 9654981312
                         </a>
                         <span className="text-white/40">·</span>
                         <a href="tel:+917303090998" className="text-sm font-bold text-white hover:text-brand-red transition-colors">
@@ -1138,7 +1138,7 @@ export default function HomePage() {
 
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                   <a
-                    href="tel:+917042933825"
+                    href="tel:+917303090998"
                     className="btn-primary text-xs sm:text-sm px-5 sm:px-6 py-3 inline-flex items-center justify-center gap-2 font-bold min-h-[44px]"
                   >
                     <Phone className="w-4 h-4" />

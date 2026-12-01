@@ -55,8 +55,8 @@ const INDUSTRIES = [
   { name: 'Hotels & Hospitality', icon: '🏨', desc: 'Full-scale central kitchens, banquet cooking ranges, and 24/7 all-day dining solutions.' },
   { name: 'Restaurants & Cafés', icon: '🍽️', desc: 'Compact high-efficiency cook lines, griddles, fryers, and custom service counters.' },
   { name: 'Hospitals & Healthcare Facilities', icon: '🏥', desc: 'Sanitary stainless steel diet prep, warm holding units, and sterile tray lines.' },
-  { name: 'Schools, Colleges & Institutions', icon: '🎓', desc: 'High-capacity mess kitchens, bulk boilers, steam pans, and automatic roti lines.' },
-  { name: 'Corporate Offices & Industrial Canteens', icon: '🏢', desc: 'Modular employee dining counters, hygienic dishwashing, and bulk cooking ranges.' },
+  { name: 'Schools, Colleges & Institutions', icon: '🎓', desc: 'High-capacity mess kitchens, boilers / boiling pans, and automatic roti lines.' },
+  { name: 'Institutional and Industrial Kitchens & Canteens', icon: '🏢', desc: 'Modular employee dining counters, commercial dishwashing, and bulk cooking ranges.' },
   { name: 'Bakeries & Confectioneries', icon: '🥐', desc: 'Deck ovens, spiral dough mixers, proofers, and temperature-controlled display chillers.' },
   { name: 'Food Courts & Quick-Service Restaurants', icon: '⚡', desc: 'High-speed prep stations, exhaust hoods, quick fryers, and pick-up pass counters.' },
   { name: 'Cloud Kitchens & Catering Services', icon: '🚀', desc: 'Maximized cubic space layouts, heavy-duty Chinese ranges, and bulk prep sinks.' },
@@ -76,7 +76,7 @@ const WHY_CHOOSE_US = [
   },
   {
     title: 'Quality & Durability',
-    desc: 'Food-grade SS 304 and robust components selected with long-term commercial performance in mind.',
+    desc: 'Stainless Steel 202/204/304/316 (including food-grade SS 304) and robust components selected with long-term commercial performance in mind.',
     icon: '🛡️',
   },
   {
@@ -131,9 +131,11 @@ export default function AboutPage() {
             </div>
 
             {/* Sub-label pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">
+            <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">
               <span className="w-2 h-2 rounded-full bg-brand-red animate-pulse" />
               <span>Nirvana Niche Products Private Limited</span>
+              <span className="text-white/40 hidden sm:inline">|</span>
+              <span className="text-[#FF4747] font-bold">Proud to be part of Samvardhana Motherson</span>
             </div>
 
             <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-white leading-tight">
@@ -185,7 +187,7 @@ export default function AboutPage() {
                     Our solutions are suitable for a wide range of industries, including hotels, restaurants, hospitals, educational institutions, corporate cafeterias, bakeries, food courts, cloud kitchens, and catering businesses.
                   </p>
                   <p className="text-sm sm:text-base text-brand-charcoal/85">
-                    From understanding your requirements to equipment selection, kitchen planning, installation coordination, and ongoing support, our goal is to make your commercial kitchen setup <strong>smooth, practical, and cost-effective</strong>.
+                    From understanding your requirements to equipment selection, kitchen planning, installation coordination, and ongoing nationwide support backed by our experts, our goal is to make your commercial kitchen setup <strong>smooth, practical, and cost-effective</strong>.
                   </p>
                 </div>
 
@@ -213,7 +215,7 @@ export default function AboutPage() {
                   </div>
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                     <p className="text-xs font-bold text-brand-red uppercase tracking-wider">Turnkey Coordination</p>
-                    <p className="text-sm font-medium text-white/95 mt-0.5">Custom equipment planned around your menu, space, and volume.</p>
+                    <p className="text-sm font-medium text-white/95 mt-0.5">Custom equipment planned according to your menu, space, and volume.</p>
                   </div>
                 </div>
               </div>
@@ -437,7 +439,7 @@ export default function AboutPage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                We support commercial kitchen requirements across a variety of sectors, ensuring every equipment piece matches local codes, volume, and operational pace.
+                We support commercial kitchen requirements across a variety of sectors, ensuring every piece of equipment matches local codes, capacity, and operational pace.
               </p>
             </div>
 
@@ -529,10 +531,10 @@ export default function AboutPage() {
                 Request a Custom Quote
               </Link>
               <a
-                href="tel:+917042933825"
+                href="tel:+917303090998"
                 className="px-7 py-3.5 rounded-btn bg-brand-red-deep/40 hover:bg-brand-red-deep border border-white/30 text-white font-semibold text-base transition-colors"
               >
-                Call: +91 7042933825
+                Call: +91 7303090998
               </a>
             </div>
           </div>
@@ -550,7 +552,7 @@ export default function AboutPage() {
               </h2>
               <span className="red-bar" />
               <p className="section-desc">
-                Connect directly with our Line Chief and Sales &amp; Marketing heads for project inquiries and factory visits.
+                Connect directly with our Operations and Sales &amp; Marketing leadership for project inquiries and factory visits.
               </p>
             </div>
 
@@ -563,7 +565,7 @@ export default function AboutPage() {
                     📊
                   </div>
                   <span className="text-xs font-bold uppercase tracking-wider text-brand-red block mb-1">
-                    Manager – Sales & Marketing
+                    Manager – Sales &amp; Marketing
                   </span>
                   <h3 className="text-xl font-extrabold text-brand-dark mb-3">Abhay Asthana</h3>
                   <p className="text-xs text-brand-charcoal mb-4">
@@ -572,11 +574,11 @@ export default function AboutPage() {
                 </div>
                 <div className="pt-4 border-t border-brand-border mt-auto">
                   <a
-                    href="tel:+917042933825"
+                    href="tel:+917303090998"
                     className="inline-flex items-center gap-2 text-sm font-bold text-brand-dark hover:text-brand-red transition-colors"
                   >
                     <span>📞</span>
-                    <span>+91 7042933825</span>
+                    <span>+91 7303090998</span>
                   </a>
                 </div>
               </div>
@@ -594,11 +596,11 @@ export default function AboutPage() {
                 </div>
                 <div className="pt-4 border-t border-brand-border mt-auto">
                   <a
-                    href="tel:+917303090998"
+                    href="tel:+919654981312"
                     className="inline-flex items-center gap-2 text-sm font-bold text-brand-dark hover:text-brand-red transition-colors"
                   >
                     <span>📞</span>
-                    <span>+91 7303090998</span>
+                    <span>+91 9654981312</span>
                   </a>
                 </div>
               </div>
@@ -634,7 +636,10 @@ export default function AboutPage() {
 
             {/* Bottom Brand Motto */}
             <div className="mt-12 text-center text-sm font-semibold text-brand-charcoal/80">
-              Nirvana Niche Products Private Limited &mdash; Your Partner in Commercial Kitchen Solutions.
+              Nirvana Niche Products Private Limited &mdash; Your Partner in Commercial Kitchen Solutions.{' '}
+              <span className="text-brand-red font-bold block sm:inline mt-1 sm:mt-0 sm:ml-2">
+                Proud to be part of Samvardhana Motherson
+              </span>
             </div>
           </div>
         </section>

@@ -6,27 +6,27 @@ import { ChevronDown, HelpCircle } from 'lucide-react'
 const FAQ_ITEMS = [
   {
     q: 'What types of commercial kitchen equipment does Nirvana offer?',
-    a: 'Nirvana Niche Products Private Limited provides a complete industrial portfolio across 18 specialized categories — including heavy-duty commercial cooking ranges (single, two & stock pot burners), automatic chapati machines, commercial refrigeration units, SS 304 worktables & trolleys, food preparation machines, warewashing sink stations, commercial ventilation hoods, and bakery ovens.',
+    a: 'Nirvana Niche Products Private Limited provides a complete industrial portfolio across specialized commercial kitchen categories — including heavy-duty cooking ranges (single, two, three & four burner ranges and stock pot burners), boilers / bratt pans / boiling pans, automatic chapati machines, commercial refrigeration units, SS 202/204/304/316 work tables & mobile running trolleys, food preparation machines, dishwashers, pre-rinse units, commercial sink stations, exhaust hoods with SS baffle filters, and bakery equipment.',
   },
   {
     q: 'Can Nirvana manufacture customized stainless steel kitchen equipment?',
-    a: 'Yes. Custom stainless steel fabrication is one of our core manufacturing strengths. At our Noida Sector-6 plant, we build custom worktables, preparation counters with built-in splashbacks, sink units, mobile service trolleys, and specialized kitchen fixtures fabricated precisely to your architectural floor plan and operational dimensions.',
+    a: 'Yes. Custom stainless steel fabrication is one of our core manufacturing strengths. At our Noida Sector-6 plant, we manufacture custom SS preparation counters & work tables, sink units, mobile running trolleys, exhaust hoods with SS baffle filters, and specialized kitchen fixtures fabricated precisely according to your architectural floor plan and operational dimensions.',
   },
   {
     q: 'Which fabrication materials and grades are supported?',
-    a: 'We work primarily with food-grade Stainless Steel (SS 304 for food contact, hygiene, and corrosion resistance; SS 316 for enhanced chemical resistance), heavy-gauge Mild Steel (MS) for load-bearing structural frames and storage systems, and specialized Aluminium for lightweight panels and enclosures.',
+    a: 'We fabricate using Stainless Steel 202/204/304/316 (including food-grade SS 304 for food contact and hygiene, and SS 316 for enhanced corrosion resistance), heavy-gauge Mild Steel (MS) for load-bearing structural frames and storage systems, and Aluminium for lightweight panels and enclosures — always distinguishing Mild Steel (MS) and Stainless Steel (SS) appropriately.',
   },
   {
     q: 'Does Nirvana provide kitchen planning and 3D layout engineering?',
-    a: 'Yes. We deliver complete turnkey solutions from the initial concept stage. Our engineering team creates 3D CAD kitchen layouts and space plans, optimizing workflow routes, utility connections (plumbing, gas, electrical), and hygiene zoning for hotels, restaurants, industrial canteens, and institutional facilities.',
+    a: 'Yes. We deliver complete turnkey solutions from the initial concept stage. Our engineering team creates 3D CAD kitchen layouts and space plans, optimizing workflow routes, utility connections (plumbing, gas, electrical), and hygiene zoning for hotels, restaurants, hospitals, and institutional and industrial kitchens & canteens.',
   },
   {
-    q: 'Is on-site installation and after-sales service available across India?',
-    a: 'Yes. Nirvana operates a comprehensive Pan-India delivery, installation, and after-sales maintenance network. Our certified technicians coordinate on-site equipment commissioning and offer preventive maintenance contracts (AMC) backed by our ISO 9001:2015 certified quality management system.',
+    q: 'Are on-site installation and after-sales service available across India?',
+    a: 'Yes. Nirvana Niche Products Private Limited provides nationwide service and support, backed by our experts. Our experienced engineers and technicians coordinate on-site delivery, equipment commissioning, and preventive maintenance contracts (AMC) across India.',
   },
   {
     q: 'How can a customer or consultant request a manufacturer quotation?',
-    a: 'You can submit your project requirements using our online quotation form on this page, email our engineering desk at Info.nnpplindia@motherson.com, or call us directly at +91 7042933825 or +91 7303090998. We provide itemized factory quotations with detailed technical equipment specifications within 24 hours.',
+    a: 'You can submit your project requirements using our online quotation form on this page, email our engineering desk at Info.nnpplindia@motherson.com, or call us directly at +91 9654981312 or +91 7303090998. We provide itemized factory quotations with detailed technical equipment specifications within 24 hours.',
   },
 ]
 

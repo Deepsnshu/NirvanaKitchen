@@ -29,10 +29,10 @@ const NAV_LINKS = [
 const FEATURED_CATEGORIES = [
   { label: 'Cooking Equipment',       id: 'cooking-equipment',       icon: Flame,     desc: 'Heavy-duty ranges, stock pots & tandoors' },
   { label: 'Refrigeration Equipment', id: 'refrigeration-equipment', icon: Snowflake, desc: 'Commercial chillers, freezers & cold rooms' },
-  { label: 'Custom SS Fabrication',   id: 'tables-trolleys',         icon: Layers,    desc: 'SS 304 worktables, trolleys & counters' },
-  { label: 'Washing Equipment',       id: 'washing-equipment',       icon: Waves,     desc: 'Commercial sink units & pot wash stations' },
-  { label: 'Display Counters',        id: 'display-counters',        icon: Store,     desc: 'Curved & flat glass heated display counters' },
-  { label: 'Customize Equipment',     id: 'customize-equipment',     icon: Layers,    desc: 'Bespoke live food counters & catering stations' },
+  { label: 'Custom SS Fabrication',   id: 'tables-trolleys',         icon: Layers,    desc: 'SS 202/204/304/316 work tables, trolleys & counters' },
+  { label: 'Washing Equipment',       id: 'washing-equipment',       icon: Waves,     desc: 'Dishwashers, pre-rinse units & SS sink stations' },
+  { label: 'Display Counters',        id: 'display-counters',        icon: Store,     desc: 'Air-cooled, direct-cool, curved, flat & heated glass' },
+  { label: 'Custom Equipment',        id: 'customize-equipment',     icon: Layers,    desc: 'Bespoke live food counters, BBQ & catering stations' },
 ]
 
 export default function Navbar() {
@@ -72,10 +72,10 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brand-border/80 shadow-nav transition-all duration-300">
       <div className="site-container">
-        <div className="flex items-center justify-between h-16 sm:h-20">
+        <div className="flex items-center justify-between gap-3 sm:gap-4 h-16 sm:h-20">
 
           {/* ── LOGO ──────────────────────────────────────────────────────── */}
-          <div className="flex-shrink-0">
+          <div className="flex-shrink-0 flex items-center">
             <Logo variant="horizontal" size="md" />
           </div>
 
@@ -96,7 +96,7 @@ export default function Navbar() {
                     <Link
                       href={link.href}
                       className={`nav-link inline-flex items-center gap-1.5 py-2 font-medium text-sm transition-colors duration-200 ${
-                        isActive || pathname.startsWith('/products') ? 'text-brand-red font-semibold' : 'text-brand-charcoal hover:text-brand-red'
+                        isActive || pathname.startsWith('/products') ? 'active text-brand-red font-semibold' : 'text-brand-charcoal hover:text-brand-red'
                       }`}
                       aria-expanded={dropdownOpen}
                     >
@@ -130,7 +130,7 @@ export default function Navbar() {
                           onClick={() => handleCategoryNav('all')}
                           className="text-xs font-semibold text-brand-red hover:underline inline-flex items-center gap-1"
                         >
-                          <span>All 18 Categories</span>
+                          <span>Explore All Categories</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
@@ -182,14 +182,11 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`nav-link relative py-2 font-medium text-sm transition-colors duration-200 ${
-                    isActive ? 'text-brand-red font-semibold' : 'text-brand-charcoal hover:text-brand-red'
+                  className={`nav-link py-2 font-medium text-sm transition-colors duration-200 ${
+                    isActive ? 'active text-brand-red font-semibold' : 'text-brand-charcoal hover:text-brand-red'
                   }`}
                 >
                   {link.label}
-                  {isActive && (
-                    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-red rounded-full" />
-                  )}
                 </Link>
               )
             })}
@@ -295,10 +292,10 @@ export default function Navbar() {
                 <span>Request a Quote</span>
               </Link>
               <a
-                href="tel:+917042933825"
+                href="tel:+917303090998"
                 className="btn-outline w-full text-center py-2.5 text-xs text-brand-charcoal font-semibold flex items-center justify-center gap-2 min-h-[44px]"
               >
-                <span>Call +91 7042933825</span>
+                <span>Call +91 7303090998</span>
               </a>
             </div>
           </nav>

@@ -50,7 +50,7 @@ export default function QuoteForm() {
       }
     } catch (err) {
       setStatus('error')
-      setFeedback('Unable to connect to the server. Please call us directly at +91 7042933825.')
+      setFeedback('Unable to connect to the server. Please call us directly at +91 7303090998.')
     }
   }
 
@@ -173,7 +173,7 @@ export default function QuoteForm() {
               <option value="Custom SS Fabrication">Custom Stainless Steel Fabrication</option>
               <option value="Bakery Equipment">Commercial Bakery Equipment</option>
               <option value="Preparation Equipment">Food Preparation Equipment</option>
-              <option value="Washing Equipment">Commercial Warewashing & Sinks</option>
+              <option value="Washing Equipment">Commercial Dishwashers &amp; Sink Units</option>
               <option value="Ventilation System">Kitchen Exhaust & Ventilation Hoods</option>
               <option value="Complete Turnkey Project">Complete Turnkey Commercial Kitchen</option>
               <option value="Other">Other Equipment Inquiry</option>
