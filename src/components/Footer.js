@@ -156,9 +156,13 @@ export default function Footer() {
       {/* ── BOTTOM BAR ───────────────────────────────────────────────────── */}
       <div className="border-t border-white/10">
         <div className="site-container py-4 sm:py-5 flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4 text-center sm:text-left">
-          <p className="text-[11px] sm:text-xs text-white/40">
-            © {year} Nirvana Niche Products Private Limited. All rights reserved.
-          </p>
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-[11px] sm:text-xs text-white/40">
+            <p>© {year} Nirvana Niche Products Private Limited. All rights reserved.</p>
+            <span aria-hidden="true">·</span>
+            <Link href="/privacy-policy" className="hover:text-white/80 underline-offset-2 hover:underline transition-colors">
+              Privacy Policy
+            </Link>
+          </div>
           <p className="text-[11px] sm:text-xs text-white/60">
             <span className="text-[#FF4747] font-semibold">Proud to be part of Samvardhana Motherson</span> &nbsp;·&nbsp; ISO 9001:2015
           </p>

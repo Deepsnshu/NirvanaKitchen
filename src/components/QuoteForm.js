@@ -1,7 +1,19 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Send, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react'
+
+function inferRequirementFromProduct(productName) {
+  const p = productName.toLowerCase()
+  if (/chapati|roti/.test(p)) return 'Chapati Machines'
+  if (/refrigerat|chiller|freezer|cold room|water cooler/.test(p)) return 'Refrigeration Equipment'
+  if (/oven|kneader|bakery/.test(p)) return 'Bakery Equipment'
+  if (/dishwasher|warewashing|pre-rinse|sink|grease/.test(p)) return 'Washing Equipment'
+  if (/exhaust|hood|ventilation/.test(p)) return 'Ventilation System'
+  if (/table|trolley|shelf|rack|bin|counter|showcase|bain marie|hot case/.test(p)) return 'Custom SS Fabrication'
+  if (/vegetable cutter|grinder|peeler|pulverizer/.test(p)) return 'Preparation Equipment'
+  return 'Cooking Equipment'
+}
 
 export default function QuoteForm() {
   const [formData, setFormData] = useState({
@@ -11,9 +23,25 @@ export default function QuoteForm() {
     email: '',
     requirement: 'Cooking Equipment',
     message: '',
+    companyWebsite: '', // honeypot field for spam bots
   })
+  const [selectedProduct, setSelectedProduct] = useState('')
+  const [sourcePage, setSourcePage] = useState('/')
   const [status, setStatus] = useState('idle') // 'idle' | 'submitting' | 'success' | 'error'
   const [feedback, setFeedback] = useState('')
+
+  useEffect(() => {
+    setSourcePage(`${window.location.pathname}${window.location.search}`)
+    const product = new URLSearchParams(window.location.search).get('product')?.trim()
+    if (product) {
+      setSelectedProduct(product)
+      setFormData((prev) => ({
+        ...prev,
+        requirement: inferRequirementFromProduct(product),
+        message: prev.message || `Enquiry for: ${product}\nPlease share specifications, sizing options, and factory pricing.`,
+      }))
+    }
+  }, [])
 
   const handleChange = (e) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }))
@@ -28,7 +56,11 @@ export default function QuoteForm() {
       const res = await fetch('/api/enquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          product: selectedProduct,
+          sourcePage,
+        }),
       })
 
       const data = await res.json()
@@ -36,6 +68,7 @@ export default function QuoteForm() {
       if (res.ok && data.success) {
         setStatus('success')
         setFeedback(data.message || 'Your enquiry has been received successfully.')
+        setSelectedProduct('')
         setFormData({
           name: '',
           company: '',
@@ -43,6 +76,7 @@ export default function QuoteForm() {
           email: '',
           requirement: 'Cooking Equipment',
           message: '',
+          companyWebsite: '',
         })
       } else {
         setStatus('error')
@@ -82,6 +116,28 @@ export default function QuoteForm() {
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-3.5 sm:space-y-4">
+          {selectedProduct && (
+            <div className="px-3.5 py-2 rounded-lg bg-brand-light border border-brand-border text-xs text-brand-dark flex items-center justify-between gap-2">
+              <span>
+                Enquiring for: <strong className="text-brand-red">{selectedProduct}</strong>
+              </span>
+            </div>
+          )}
+
+          {/* Honeypot field — hidden from real users */}
+          <div className="hidden" aria-hidden="true">
+            <label htmlFor="companyWebsite">Company Website</label>
+            <input
+              type="text"
+              id="companyWebsite"
+              name="companyWebsite"
+              tabIndex={-1}
+              autoComplete="off"
+              value={formData.companyWebsite}
+              onChange={handleChange}
+            />
+          </div>
+
           {status === 'error' && (
             <div className="p-3.5 rounded-lg bg-red-50 border border-red-200 text-red-700 text-xs flex items-center gap-2">
               <AlertCircle className="w-4 h-4 flex-shrink-0" />
@@ -214,7 +270,7 @@ export default function QuoteForm() {
           </button>
 
           <p className="text-[10px] sm:text-[11px] text-center text-brand-charcoal/60 pt-1 leading-normal">
-            Official response guaranteed from Nirvana Niche Products Private Limited (Plot D-59, Sector-6, Noida).
+            Official response guaranteed from Nirvana Niche Products Private Limited (Plot D 59–60, Sector-6, Noida).
           </p>
         </form>
       )}

@@ -7,6 +7,16 @@ export const metadata = {
   title: 'Contact Us & Request a Quote | Nirvana Niche Products Private Limited',
   description:
     'Contact Nirvana Niche Products Private Limited (Proud to be part of Samvardhana Motherson). Factory & Office at Sector-6, Noida. Commercial kitchen equipment and custom fabrication quotations.',
+  alternates: {
+    canonical: '/contact',
+  },
+  openGraph: {
+    title: 'Contact Us & Request a Quote | Nirvana Niche Products Private Limited',
+    description:
+      'Request factory quotations for commercial kitchen equipment or custom stainless steel fabrication in Sector-6, Noida.',
+    url: '/contact',
+    images: [{ url: '/images/og-share.jpg', width: 1200, height: 630 }],
+  },
 }
 
 export default function ContactPage() {
@@ -97,6 +107,14 @@ export default function ContactPage() {
                       <p className="text-xs sm:text-sm font-medium text-brand-dark mt-1 leading-snug">
                         Plot D 59–60, Sector-6, Noida, Uttar Pradesh 201301, India
                       </p>
+                      <a
+                        href="https://maps.google.com/?q=Plot+D+59-60,+Sector-6,+Noida,+Uttar+Pradesh+201301,+India"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block text-xs font-bold text-brand-red hover:underline mt-1.5"
+                      >
+                        Open in Google Maps ↗
+                      </a>
                     </div>
                   </div>
 

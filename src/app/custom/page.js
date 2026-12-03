@@ -1,1 +1,5 @@
-export { default } from '../fabrication/page'
+import { redirect } from 'next/navigation'
+
+export default function CustomPage() {
+  redirect('/fabrication')
+}

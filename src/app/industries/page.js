@@ -20,6 +20,16 @@ export const metadata = {
   title: 'Industries We Serve | Nirvana Niche Products Private Limited',
   description:
     'Serving businesses across India — commercial kitchen equipment solutions for hotels, hospitals, restaurants, institutional and industrial kitchens & canteens, and cloud kitchens.',
+  alternates: {
+    canonical: '/industries',
+  },
+  openGraph: {
+    title: 'Industries We Serve | Nirvana Niche Products Private Limited',
+    description:
+      'Complete commercial kitchen setups for hotels, hospitals, QSR chains, industrial plants, corporate canteens, and institutions across India.',
+    url: '/industries',
+    images: [{ url: '/images/og-share.jpg', width: 1200, height: 630 }],
+  },
 }
 
 const INDUSTRIES = [
