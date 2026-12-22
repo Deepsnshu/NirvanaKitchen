@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { SITE_ON_HOLD } from '@/config/siteStatus'
 
 const RATE_WINDOW_MS = 10 * 60 * 1000
 const MAX_REQUESTS_PER_WINDOW = 10
@@ -47,6 +48,13 @@ function isRateLimited(request) {
 
 export async function POST(request) {
   try {
+    if (SITE_ON_HOLD) {
+      return NextResponse.json(
+        { error: 'Website is temporarily unavailable.' },
+        { status: 503 }
+      )
+    }
+
     if (isRateLimited(request)) {
       return NextResponse.json(
         { error: 'Too many requests received. Please wait a few minutes or call us directly at +91 7303090998.' },

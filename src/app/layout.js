@@ -1,6 +1,7 @@
 import './globals.css'
 import Script from 'next/script'
 import WhatsAppButton from '@/components/WhatsAppButton'
+import { SITE_ON_HOLD } from '@/config/siteStatus'
 
 const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nirvanacommercialkitchen.com'
@@ -49,7 +50,7 @@ const ORGANIZATION_SCHEMA = {
   },
 }
 
-export const metadata = {
+const DEFAULT_METADATA = {
   metadataBase: new URL(SITE_URL),
   title:
     'Nirvana Niche Products Private Limited | Commercial Kitchen Solutions & Equipment',
@@ -88,6 +89,23 @@ export const metadata = {
   },
 }
 
+export function generateMetadata() {
+  if (SITE_ON_HOLD) {
+    return {
+      metadataBase: new URL(SITE_URL),
+      title: 'Website Temporarily Unavailable',
+      description:
+        'This site is currently offline due to pending administrative / billing verification.',
+      robots: {
+        index: false,
+        follow: false,
+      },
+    }
+  }
+
+  return DEFAULT_METADATA
+}
+
 export const viewport = {
   width: 'device-width',
   initialScale: 1,
@@ -101,18 +119,26 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(ORGANIZATION_SCHEMA),
-          }}
-        />
+        {!SITE_ON_HOLD ? (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(ORGANIZATION_SCHEMA),
+            }}
+          />
+        ) : null}
       </head>
-      <body className="antialiased min-h-screen text-brand-charcoal bg-brand-white selection:bg-brand-red selection:text-white">
+      <body
+        className={`antialiased min-h-screen ${
+          SITE_ON_HOLD
+            ? 'bg-slate-950 text-slate-100'
+            : 'text-brand-charcoal bg-brand-white selection:bg-brand-red selection:text-white'
+        }`}
+      >
         {children}
-        <WhatsAppButton />
+        {!SITE_ON_HOLD ? <WhatsAppButton /> : null}
 
-        {GA_ID ? (
+        {!SITE_ON_HOLD && GA_ID ? (
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
